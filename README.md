@@ -1,6 +1,6 @@
 本项目已迁移，新项目订阅地址：
 
-https://hub.gitmirror.com/https://raw.githubusercontent.com/wzh15802/tvbox/master/tv.json
+https://gh-proxy.com/https://raw.githubusercontent.com/wzh15802/tvbox/main/tv.json
 
 影视仓多源管理系统上线，随时更新，同步推送Git
 
